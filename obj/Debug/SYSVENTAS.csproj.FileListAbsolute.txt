@@ -1,0 +1,35 @@
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe.config
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.pdb
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmPrincipal.resources
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.Properties.Resources.resources
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.GenerateResource.cache
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.exe
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.pdb
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.exe.config
+C:\Users\UPN\Desktop\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmProductos.resources
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.AssemblyReference.cache
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.exe.config
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.exe
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.pdb
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe.config
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.pdb
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmPrincipal.resources
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmProductos.resources
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.Properties.Resources.resources
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.GenerateResource.cache
+C:\Users\UPN\Downloads\FP-SEMANA10\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.pdb
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe.config
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\bin\Debug\SYSVENTAS.pdb
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmPrincipal.resources
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.frmProductos.resources
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.Properties.Resources.resources
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.GenerateResource.cache
+C:\Users\anggi\OneDrive\Escritorio\FP-SEMANA10-CONTINUACION 11\FP-SEMANA10\SYSVENTAS\obj\Debug\SYSVENTAS.csproj.CoreCompileInputs.cache

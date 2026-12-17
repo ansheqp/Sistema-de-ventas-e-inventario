@@ -1,0 +1,26 @@
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.exe.config
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.pdb
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.Properties.Resources.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.GenerateResource.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.pdb
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmPrincipal.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmProductos.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmVentas.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmLogin.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.exe.config
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\bin\Debug\SYSVENTAS.pdb
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.AssemblyReference.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmLogin.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmPrincipal.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmProductos.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.frmVentas.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.Properties.Resources.resources
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.GenerateResource.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS_LURDFER.csproj.CoreCompileInputs.cache
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.exe
+C:\Users\anggi\OneDrive\Escritorio\Anshe_ING\3er ciclo\Fundamentos\ProyectoFinal\SYSVENTAS_LURDFER\obj\Debug\SYSVENTAS.pdb
